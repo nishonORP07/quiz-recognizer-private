@@ -1,0 +1,26 @@
+{
+  "$schema": "https://meshcentral.com/schemas/config.json",
+  "settings": {
+    "cert": "floyd2.vps.webdock.cloud",
+    "port": 4430,
+    "aliasPort": 443,
+    "redirPort": 8088,
+    "exactPorts": false,
+    "minify": true,
+    "sessionKey": "MeshCentralSecureSessionKey2026AutoRMM!#",
+    "allowAutoAccountCreate": true,
+    "certUrl": "https://floyd2.vps.webdock.cloud",
+    "trustedProxy": "127.0.0.1",
+    "agentPong": 30,
+    "tlsoffload": true
+  },
+  "domains": {
+    "": {
+      "title": "Floyd2 Cloud RMM",
+      "title2": "Official MeshCentral",
+      "newAccounts": true,
+      "userNameIsEmail": false,
+      "certUrl": "https://floyd2.vps.webdock.cloud"
+    }
+  }
+}

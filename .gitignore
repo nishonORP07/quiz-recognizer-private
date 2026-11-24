@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Go binaries
+*.exe
+*.dll
+bin/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
